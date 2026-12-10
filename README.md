@@ -1,167 +1,178 @@
-<h3 align="center"> <img src="https://readme-typing-svg.herokuapp.com?color=00F7FF&center=true&vCenter=true&lines=Frontend+Developer+%7C+SaaS+Engineer;UI%2FUX+Designer;Creative+Thinker;Building+Modern+Web+Apps;Specializing+in+React.js+%26+TailwindCSS+Design;Building+Production-Grade+Web+Apps;Always+Learning+New+Things" alt="Animation typing"/></h3>
-
-<img
-  src="https://komarev.com/ghpvc/?username=lakshan-beast&style=for-the-badge"
-  alt="Profile views" />
-
-<img
-  align="right"
-  height="300"
-  zIndex="99"
-  src="https://media0.giphy.com/media/v1.Y2lkPTc5MGI3NjExeXl6OWlsdGMwdGJsZms0bWZ5Mmw3bHpiNXA4ZGR4N2lzd2N1NnJscCZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/f3iwJFOVOwuy7K6FFw/giphy.gif" alt="Hero Image"/>
-
-<div align="left">
-  <h2>🚀 About Me</h2>
-  <p>
-    I am a passionate Full-Stack Frontend Developer specializing in engineering
-    scalable Web Applications and Production-Grade SaaS ecosystems. My expertise
-    lies in architecting performance-optimized client-side structures,
-    state-driven dynamic routing, and seamless real-time cloud data management
-    handlers. I heavily leverage modern AI-assisted workflows to accelerate development and focus deeply on web security foundations.
-  </p>
+<!-- MONOCHROME EDITORIAL HEADER -->
+<div align="center">
+  <img src="https://readme-typing-svg.herokuapp.com?font=Space+Grotesk&weight=700&size=21&duration=3200&pause=900&color=FFFFFF&background=0A0A0A&center=true&vCenter=true&width=780&height=58&lines=LAKSHAN+SANDEEPA+%E2%80%94+FRONTEND+ENGINEER+%26+UI+ARCHITECT;FOUNDER+%40+SYNCXEL+STUDIO+%7C+REACT+%C2%B7+TYPESCRIPT+%C2%B7+TAILWIND+V4;SHIPPING+HIGH-CRAFT+SAAS%2C+D2C+STOREFRONTS+%26+DESIGN+SYSTEMS" alt="Lakshan Sandeepa Header" />
 </div>
 
-<div align="left">
-  <h2 class="section-heading">🌐 Connect with Me</h2>
-  <p>
-    Let's collaborate and innovate together! You can find my latest production
-    milestones and professional network updates on LinkedIn, or explore my
-    ongoing project deployments through Linktree. I am always open to exciting
-    full-stack opportunities, code reviews, or exchanging ideas about modern
-    frontend engineering trends.
-  </p>
-  <a href="https://linkedin.com">
-    <img
-      src="https://img.shields.io/badge/LinkedIn-0e76a8?style=for-the-badge&logo=linkedin&logoColor=white" alt="Linkedin"/>
-  </a>
-
-  <a href="mailto:lakshansandeepa0305@gmail.com">
-    <img
-      src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
-  </a>
-</div>
-
-<!-- <div align="left">
-  <h2>🚀 GitHub Commits</h2>
-  <p>
-    This section highlights my daily core engineering activity, showcasing the
-    codebases I am currently optimizing. Each commit reflects logical updates,
-    clean component separations, and bug fixes to ongoing systems—showcasing my
-    absolute commitment to writing scalable, production-ready code.
-  </p>
-    
-  <img
-    src="https://raw.githubusercontent.com/lakshan-beast/lakshan-beast/output/github-contribution-grid-snake-dark.svg#gh-dark-mode-only"
-    alt="GitHub Contribution Grid Snake Animation Dark Mode" />
-  <img
-    src="https://raw.githubusercontent.com/lakshan-beast/lakshan-beast/output/github-contribution-grid-snake.svg#gh-light-mode-only"
-    alt="GitHub Contribution Grid Snake Animation Light Mode" />
-</div> -->
-
-<div align="left">  
-  <h2 class="section-heading">💻 Programming Languages</h2>
-  <p>
-    As a logical engineer, I leverage a versatile selection of programming
-    languages to translate complex business workflows into robust, efficient
-    software products. These are the core languages I wield to build scalable
-    logic and clean codebases:
-  </p>
-
-  <!-- W3Schools Profile Badge -->
-[![W3Schools](https://img.shields.io/badge/W3Schools-04AA6D?style=for-the-badge&logo=w3schools&logoColor=white)](https://www.w3profile.com/BL4CKWOLF/)
-
- [![MySkills](https://skillicons.dev/icons?i=js,ts,html,css)](https://skillicons.dev)
-</div>
-
-<div align="left">
-  <h2 class="section-heading">🔧 Frameworks, Libraries & UI Engines</h2>
-  <p>
-    Frameworks and advanced styling architectures form the backbone of my
-    development process, providing the speed and structure required for
-    high-performance apps. I focus on modular component design systems that
-    deliver absolute responsiveness and exceptional user experience across all
-    device breakpoints:
-  </p>
-
- [![MySkills](https://skillicons.dev/icons?i=react,scss,vite,tailwind)](https://skillicons.dev)
-</div>
-
-### 🤖 AI & Productivity Workflows
-I deeply integrate modern AI engines into my engineering lifecycle to maximize development velocity, code optimization, and rapid interface prototyping:
-
-* ChatGPT & Claude 3.5 Sonnet — Advanced logic structuring, performance optimization, and algorithmic refactoring.
-* Cursor AI Editor — Context-aware, prompt-driven primary smart development environment.
-* v0.dev (by Vercel) — Generative UI components, layout scaffolding, and rapid Tailwind CSS prototyping.
-
-### 🛡️ Security, Networks & Foundations (In Progress)
-To evolve as a robust, T-Shaped Engineer, I am continuously training my core technical knowledge well beyond frontend UI architectures:
-
-• AI & Intelligence Foundations — OpenAI Academy (Prompt Engineering & Foundations)
-• Infrastructure & Cloud Computing — Microsoft Certified: Azure Fundamentals (AZ-900)
-• Security & Architecture — Cisco Academy (Junior Cybersecurity Analyst Career Path)
-• Information Security & Privacy — IBM SkillsBuild (Cybersecurity Fundamentals)
-• Global Communication Readiness — British Council (Workplace Proficiency Certificate)
-
-### 🛠️ Advanced Engineering Toolsets
-Writing enterprise-grade code requires precise modular isolated development and comprehensive testing pipelines:
-
-* Cypress Testing — End-to-End automation testing, stable interface checks, and user flow tracking.
-
-### ☁️ Cloud & Core Engineering Tech Stack
-The foundational technologies, frameworks, and database engines I wield daily to ship performance-driven web products:
-
-* Languages & Core: JavaScript (ES6+), TypeScript, HTML5, CSS3, SCSS
-* Frameworks & UI: React.js, Next.js, Vite, Tailwind CSS
-* Cloud & DevOps: Amazon Web Services (AWS), Google Firebase, Vercel, NPM, Git, GitHub, VS Code
-
-
-<div align="left">
-  <h2 class="section-heading">📊 GitHub Stats</h2>
-  <p>
-    Peek into my GitHub stats to see how I balance modular code architecture,
-    production debugging, and collaborative version control matrices! Welcome to
-    the real-time timeline of my digital engineering journey.
-  </p>
-
-  <img
-    style="border: 'none'; margin: '0 auto';" 
-    src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=lakshan-beast&theme=github_dark"
-    alt="Zane's GitHub Stats" />
-  <img
-    style="border: none"
-    src="https://github-readme-streak-stats.herokuapp.com/?user=lakshan-beast&theme=merko"
-    alt="Zane's Contribution Streak" />
-
-  <img
-    style="border: none"
-    src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=lakshan-beast&theme=github_dark"
-    alt="Zane's GitHub Stats" />
-
-  <img
-    style="border: none"
-    src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=lakshan-beast&theme=github_dark&utcOffset=10"
-    alt="Zane's GitHub Stats" />
-
-  <img
-    style="border: none"
-    src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=lakshan-beast&theme=github_dark"
-    alt="Zane's GitHub Stats" />
-  <img
-    style="border: none"
-    src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=lakshan-beast&theme=github_dark"
-    alt="Zane's GitHub Stats" />
-</div>
-
-## 💬 Dev Quote
 <p align="center">
-  <img
-    src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight" alt="Dev Qoutes"/>
+  <a href="https://lakshan-sandeepa-dev.vercel.app">
+    <img src="https://img.shields.io/badge/PORTFOLIO-LAKSHAN.DEV-0A0A0A?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" />
+  </a>
+  <a href="https://syncxel.vercel.app">
+    <img src="https://img.shields.io/badge/VENTURE-SYNCXEL_STUDIO-171717?style=for-the-badge&logo=react&logoColor=white" alt="Syncxel Studio" />
+  </a>
+  <a href="https://www.linkedin.com">
+    <img src="https://img.shields.io/badge/LINKEDIN-CONNECT-262626?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+  <a href="mailto:lakshansandeepa0305@gmail.com">
+    <img src="https://img.shields.io/badge/EMAIL-DISPATCH-333333?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+  </a>
+  <img src="https://komarev.com/ghpvc/?username=lakshan-beast&style=for-the-badge&color=0A0A0A&label=VIEWS" alt="Profile Views" />
 </p>
 
-<h3 style="align: 'center'; padding: '0 30px'; margin: '0 auto'">
-   <img
-    src="https://readme-typing-svg.herokuapp.com/?font=Righteous&size=25&center=true&vCenter=true&width=700&height=70&duration=6000&lines=Thanks+for+visiting!+✌️;+Shoot+me+a+message+on+Linkedin!+;+Clean+code+always+looks+like+it+was+written+by+someone+who+cares.+;+Engineering+modern+web+applications+with+absolute+precision.+;+Transforming+complex+business+logic+into+seamless+user+experiences.+;+Talk+is+cheap.+Show+me+the+code:)" alt="Thanks ">
-</h3>
-<p align="center">⭐️ Star your favorite repositories and support!</p>
+---
 
+### `01 // ARCHITECTURAL PROFILE`
 
+I am **Lakshan Sandeepa**, a **Frontend Engineer & UI Architect** based in Kandy, Sri Lanka, and the Founder of **[Syncxel Studio](https://syncxel.vercel.app)**. I focus on stripping away visual clutter to engineer fast, scalable web applications, conversion-focused D2C storefronts, and modular React + Tailwind CSS design systems.
+
+- **Syncxel Studio:** Building and distributing open-access React components, commercial UI packs, and launch-ready website templates alongside bespoke client builds.
+- **Engineering Standards:** Component-driven architecture, TypeScript strictness, choreographed Framer Motion interactions, Schema.org SEO, and 99+ Lighthouse performance.
+- **T-Shaped Execution:** Combining frontend craftsmanship with cloud backends (`Supabase`, `Firebase`), AI-accelerated engineering workflows, and web security fundamentals.
+
+---
+
+### `02 // SYNCXEL STUDIO & PRODUCTION MATRIX`
+
+<table>
+  <thead>
+    <tr>
+      <th align="left">System / Product</th>
+      <th align="left">Classification</th>
+      <th align="left">Core Architecture</th>
+      <th align="left">Deployment</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><strong>Syncxel Studio</strong></td>
+      <td>UI Component Library &amp; Digital Store</td>
+      <td><code>React</code> · <code>Tailwind v4</code> · <code>Framer Motion</code></td>
+      <td><a href="https://syncxel.vercel.app">syncxel.vercel.app ↗</a></td>
+    </tr>
+    <tr>
+      <td><strong>LS Fashion Storefront</strong></td>
+      <td>D2C Apparel &amp; WhatsApp Commerce</td>
+      <td><code>React</code> · <code>Tailwind CSS</code> · <code>Swatch Engine</code></td>
+      <td><a href="https://cns-fashion.vercel.app/">cns-fashion.vercel.app ↗</a></td>
+    </tr>
+    <tr>
+      <td><strong>Vesper Perfume</strong></td>
+      <td>Luxury Fragrance D2C Storefront</td>
+      <td><code>React</code> · <code>Supabase</code> · <code>Framer Motion</code></td>
+      <td><a href="https://vesper-perfume.vercel.app/">vesper-perfume.vercel.app ↗</a></td>
+    </tr>
+    <tr>
+      <td><strong>Unseen Tapro</strong></td>
+      <td>Sri Lanka Travel Discovery Platform</td>
+      <td><code>React</code> · <code>TypeScript</code> · <code>Firebase</code></td>
+      <td><a href="https://unseentapro.vercel.app/">unseentapro.vercel.app ↗</a></td>
+    </tr>
+    <tr>
+      <td><strong>Dream Track</strong></td>
+      <td>Gamified Academic Productivity OS</td>
+      <td><code>React</code> · <code>Firebase</code> · <code>Recharts</code></td>
+      <td><a href="https://future-plan-six.vercel.app">future-plan-six.vercel.app ↗</a></td>
+    </tr>
+    <tr>
+      <td><strong>Educa LMS</strong></td>
+      <td>Grade 6–11 Learning Resource Hub</td>
+      <td><code>React</code> · <code>SASS</code> · <code>Firebase</code></td>
+      <td><a href="https://educa-lms-platform.vercel.app/">educa-lms-platform.vercel.app ↗</a></td>
+    </tr>
+    <tr>
+      <td><strong>Info.Lanka</strong></td>
+      <td>Verified Public Services Directory</td>
+      <td><code>HTML5</code> · <code>CSS3</code> · <code>Vanilla ES6+</code></td>
+      <td><a href="https://info-lanka-project.vercel.app">info-lanka-project.vercel.app ↗</a></td>
+    </tr>
+    <tr>
+      <td><strong>JFT-Basic CBT Engine</strong></td>
+      <td>Commissioned Exam Simulator</td>
+      <td><code>Linear State Machine</code> · <code>LocalStorage</code></td>
+      <td><code>Client Production</code></td>
+    </tr>
+    <tr>
+      <td><strong>Hospitality Digital CV</strong></td>
+      <td>Commissioned Editorial Brand + A4 CV</td>
+      <td><code>React</code> · <code>Print CSS</code> · <code>JSON-LD SEO</code></td>
+      <td><code>Client Approved</code></td>
+    </tr>
+  </tbody>
+</table>
+
+---
+
+### `03 // TECHNICAL STACK & ENGINEERING WORKFLOW`
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=ts,js,react,nextjs,vite,tailwind,html,css,scss&theme=dark" alt="Frontend Stack" />
+  <br />
+  <img src="https://skillicons.dev/icons?i=firebase,supabase,aws,vercel,git,github,cypress,figma,vscode&theme=dark" alt="Cloud, Testing and Tooling Stack" />
+</p>
+
+| Domain | Technologies &amp; Practices |
+| :--- | :--- |
+| **Core Languages** | TypeScript, JavaScript (ES6+), Semantic HTML5, Modern CSS3, SASS/SCSS |
+| **Frontend &amp; Motion** | React.js, Next.js, Vite, Tailwind CSS (v3 &amp; v4), Framer Motion, Responsive Grid Systems |
+| **Cloud &amp; Data Layer** | Supabase (PostgreSQL &amp; Auth), Firebase (Firestore, Auth, Storage), REST APIs |
+| **Quality &amp; Deployment** | Cypress E2E Testing, Core Web Vitals Optimization, Schema.org SEO, Vercel CI/CD |
+| **AI-Accelerated Dev** | Cursor AI, Claude, ChatGPT, and v0.dev for rapid prototyping &amp; architectural refactoring |
+
+---
+
+### `04 // SECURITY, CLOUD & CREDENTIALS`
+
+| Track / Program | Issuing Organization | Status |
+| :--- | :--- | :--- |
+| **Junior Cybersecurity Analyst Career Path** | Cisco Networking Academy | `In Progress` |
+| **Cybersecurity Fundamentals** | IBM SkillsBuild | `In Progress` |
+| **Microsoft Certified: Azure Fundamentals (`AZ-900`)** | Microsoft | `In Progress` |
+| **Prompt Engineering &amp; AI Foundations** | OpenAI Academy | `In Progress` |
+| **Workplace Proficiency Certificate** | British Council | `Completed` |
+| **Frontend Foundations &amp; Web Standards** | W3Schools (`BL4CKWOLF`) &amp; freeCodeCamp | `Verified` |
+
+<p align="left">
+  <a href="https://www.w3profile.com/BL4CKWOLF/">
+    <img src="https://img.shields.io/badge/W3SCHOOLS_PROFILE-BL4CKWOLF-0A0A0A?style=for-the-badge&logo=w3schools&logoColor=white" alt="W3Schools Profile" />
+  </a>
+</p>
+
+---
+
+### `05 // LIVE GITHUB TELEMETRY & CONTRIBUTION MATRIX`
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/lakshan-beast/lakshan-beast/output/github-contribution-grid-snake-dark.svg#gh-dark-mode-only" alt="GitHub Contribution Grid Snake Dark Mode" />
+  <img src="https://raw.githubusercontent.com/lakshan-beast/lakshan-beast/output/github-contribution-grid-snake.svg#gh-light-mode-only" alt="GitHub Contribution Grid Snake Light Mode" />
+</p>
+
+<p align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=lakshan-beast&theme=github_dark" alt="Lakshan's GitHub Profile Details" />
+</p>
+
+<p align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=lakshan-beast&theme=github_dark" alt="Lakshan's GitHub Stats" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=lakshan-beast&theme=github_dark" alt="Lakshan's Top Languages" />
+</p>
+
+<p align="center">
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=lakshan-beast&theme=dark&background=0A0A0A&border=262626&ring=FFFFFF&fire=FFFFFF&currStreakLabel=FFFFFF" alt="Lakshan's Contribution Streak" />
+</p>
+
+---
+
+### `06 // PHILOSOPHY & DIRECT DISPATCH`
+
+> *"Clean architecture is not about adding more layers—it is about removing everything unnecessary until speed, clarity, and reliability remain."*
+
+<p align="center">
+  <a href="https://lakshan-sandeepa-dev.vercel.app">
+    <img src="https://img.shields.io/badge/EXPLORE_PORTFOLIO-0A0A0A?style=for-the-badge&logo=vercel&logoColor=white" alt="Explore Portfolio" />
+  </a>
+  <a href="https://syncxel.vercel.app">
+    <img src="https://img.shields.io/badge/SYNCXEL_STUDIO-171717?style=for-the-badge&logo=framer&logoColor=white" alt="Syncxel Studio" />
+  </a>
+  <a href="mailto:lakshansandeepa0305@gmail.com">
+    <img src="https://img.shields.io/badge/INITIATE_A_BUILD-262626?style=for-the-badge&logo=gmail&logoColor=white" alt="Initiate a Build" />
+  </a>
+</p>
